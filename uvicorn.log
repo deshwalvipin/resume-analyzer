@@ -1,0 +1,7 @@
+nohup: ignoring input
+INFO:     Started server process [3458]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:33320 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33332 - "POST /api/verify HTTP/1.1" 200 OK
